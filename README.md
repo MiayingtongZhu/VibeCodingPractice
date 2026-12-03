@@ -2,8 +2,9 @@
 
 A dual-sided AI recruitment prototype built through **vibe coding**, designed to help candidates communicate their experience more clearly and help recruiters evaluate applicants with more transparent evidence.
 
-### 🔗 Live Demo
-**[Launch AI Career Bridge](https://ai-career-bridge-sys-d2yw.bolt.host/)**
+### 🔗 Project Links
+- **[Launch Live Demo](https://ai-career-bridge-sys-d2yw.bolt.host/)**
+- **[Read the Full Project Design (PDF)](<AI-HR%20STAR%E6%9C%B1%E9%A2%96%E5%BD%A4%E8%AE%BE%E8%AE%A1%E6%96%87%E6%A1%A3_Career%20Bridge.pdf>)**
 
 > Demo availability depends on the external hosting service.
 
@@ -37,9 +38,9 @@ The prototype offers two workflows:
 3. **V3 — Recruiter controls:** introduced adjustable evaluation weights and improved layout for longer AI outputs.
 
 ## 📄 Project Documentation
-The full seven-page design document, *AI Career Bridge 方案设计*, covers the problem diagnosis, product design, AI tool selection, prompt design, iteration log and evaluation.
+**[View the 7-page AI Career Bridge Design Document](<AI-HR%20STAR%E6%9C%B1%E9%A2%96%E5%BD%A4%E8%AE%BE%E8%AE%A1%E6%96%87%E6%A1%A3_Career%20Bridge.pdf>)**
 
-**PDF upload pending:** The original design PDF is available and can be added to this repository as `docs/AI-Career-Bridge-Design.pdf`.
+The document covers the problem diagnosis, product design, AI tool selection, prompt design, iteration log and evaluation.
 
 ## Project Status
 This repository currently documents a **prototype and design case study**. The full implementation source code has not yet been added to this repository. Features above are described according to the project design document and should not be interpreted as independently benchmarked production capabilities.
